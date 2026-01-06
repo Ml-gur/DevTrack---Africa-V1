@@ -210,6 +210,13 @@ export function SupabaseAuthProvider({ children }: { children: ReactNode }) {
 
       if (signUpError) {
         console.error('❌ Supabase signup error:', signUpError)
+        // Check for "Failed to fetch" which indicates network/configuration issues
+        if (signUpError.message && signUpError.message.includes('Failed to fetch')) {
+          return {
+            success: false,
+            message: 'Unable to connect to the authentication server. Please check your internet connection or project configuration.'
+          }
+        }
         return { success: false, message: signUpError.message }
       }
 
@@ -273,6 +280,13 @@ export function SupabaseAuthProvider({ children }: { children: ReactNode }) {
 
       if (error) {
         console.error('Sign in error:', error)
+        // Check for "Failed to fetch" which indicates network/configuration issues
+        if (error.message && error.message.includes('Failed to fetch')) {
+          return {
+            success: false,
+            message: 'Unable to connect to the authentication server. Please check your internet connection or project configuration.'
+          }
+        }
         return { success: false, message: error.message }
       }
 
