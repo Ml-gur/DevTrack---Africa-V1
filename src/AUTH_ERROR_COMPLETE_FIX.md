@@ -126,7 +126,7 @@ The following files have been updated to use the correct auth context:
 
 All now import from:
 ```tsx
-import { useAuth } from '../contexts/SupabaseAuthContext';
+import { useAuth } from '../contexts/LocalOnlyAuthContext';
 ```
 
 ## 🧪 Testing Checklist

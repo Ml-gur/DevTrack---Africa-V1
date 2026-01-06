@@ -11,7 +11,7 @@ import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from './ui/t
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from './ui/dialog'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from './ui/tabs'
 import { Progress } from './ui/progress'
-import { useAuth } from '../contexts/SupabaseAuthContext'
+import { useAuth } from '../contexts/LocalOnlyAuthContext'
 import { supabaseService } from '../utils/supabase/database-service'
 import { Project, Task, CommunityPost, Notification } from '../types/database'
 

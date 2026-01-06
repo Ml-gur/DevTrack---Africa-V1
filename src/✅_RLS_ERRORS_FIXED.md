@@ -327,7 +327,7 @@ The new trigger prevents this:
 
 ### Your Code (Already Correct):
 ```typescript
-// contexts/SupabaseAuthContext.tsx
+// contexts/LocalOnlyAuthContext.tsx
 const { data: profileData } = await supabase
   .from('profiles')  // ✅ Correct
   .select('*')

@@ -15,7 +15,7 @@ This entire directory contains deprecated Firebase components that are no longer
 
 ## Current Architecture
 DevTrack Africa now uses:
-- **Authentication**: Supabase Auth (`/contexts/SupabaseAuthContext.tsx`)
+- **Authentication**: Supabase Auth (`/contexts/LocalOnlyAuthContext.tsx`)
 - **Database**: Supabase Database (`/utils/supabase/database-service.ts`)
 - **Real-time**: Supabase Realtime subscriptions
 - **Storage**: Supabase Storage (when needed)

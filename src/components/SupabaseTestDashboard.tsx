@@ -5,7 +5,7 @@ import { Alert, AlertDescription } from './ui/alert'
 import { CheckCircle, XCircle, Database, Users, Wifi } from 'lucide-react'
 import { supabase } from '../utils/supabase/client'
 import { supabaseService } from '../utils/supabase/database-service'
-import { useAuth } from '../contexts/SupabaseAuthContext'
+import { useAuth } from '../contexts/LocalOnlyAuthContext'
 
 interface TestStatus {
   connection: 'success' | 'error' | 'testing'

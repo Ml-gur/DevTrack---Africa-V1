@@ -144,7 +144,7 @@ After email confirmation:
 
 I've already updated these files for you:
 
-1. **`/contexts/SupabaseAuthContext.tsx`**
+1. **`/contexts/LocalOnlyAuthContext.tsx`**
    - Added `resendConfirmation()` function
    - Handles email confirmation properly
 

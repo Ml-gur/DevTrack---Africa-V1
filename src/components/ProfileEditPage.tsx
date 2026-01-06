@@ -14,7 +14,7 @@ import {
   ArrowLeft,
   AlertCircle
 } from 'lucide-react';
-import { useAuth } from '../contexts/SupabaseAuthContext';
+import { useAuth } from '../contexts/LocalOnlyAuthContext';
 import { 
   formatPhoneNumber, 
   validatePhoneNumber, 

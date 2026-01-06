@@ -37,7 +37,7 @@ EnhancedProjectCreationWizard.tsx (remove ProjectForm.tsx)
 ```bash
 # Contexts
 contexts/AuthProviderFixed.tsx
-contexts/SupabaseAuthContext.tsx
+contexts/LocalOnlyAuthContext.tsx
 
 # Setup helpers (after initial setup)
 components/DatabaseSetupHelper.tsx

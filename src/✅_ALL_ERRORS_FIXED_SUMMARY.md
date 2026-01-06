@@ -26,7 +26,7 @@
 
 ### 1. Authentication System Rewrite
 
-**File: `/contexts/SupabaseAuthContext.tsx`**
+**File: `/contexts/LocalOnlyAuthContext.tsx`**
 
 #### `signUp()` Function
 ```typescript
@@ -229,7 +229,7 @@ Created complete database schema:
 
 | File | Changes | Lines Changed |
 |------|---------|---------------|
-| `/contexts/SupabaseAuthContext.tsx` | Complete rewrite of auth functions | ~150 lines |
+| `/contexts/LocalOnlyAuthContext.tsx` | Complete rewrite of auth functions | ~150 lines |
 | `/utils/supabase-database.ts` | Removed all edge function calls | ~400 lines |
 
 ### Files Created

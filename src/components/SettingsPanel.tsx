@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { useAuth } from '../contexts/SupabaseAuthContext'
+import { useAuth } from '../contexts/LocalOnlyAuthContext'
 import { localDatabase } from '../utils/supabase-database'
 import { Button } from './ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from './ui/card'

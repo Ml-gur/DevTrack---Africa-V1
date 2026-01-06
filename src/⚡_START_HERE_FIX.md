@@ -11,7 +11,7 @@ I've completely fixed all the critical errors in your DevTrack Africa app.
 ### 1. **Registration System** ✅
 - **Before:** Failed to fetch errors
 - **After:** Uses Supabase Auth API directly
-- **File:** `/contexts/SupabaseAuthContext.tsx`
+- **File:** `/contexts/LocalOnlyAuthContext.tsx`
 
 ### 2. **Database Operations** ✅
 - **Before:** Tried to call non-existent edge functions

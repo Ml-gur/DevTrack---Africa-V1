@@ -5,7 +5,7 @@
  */
 
 import React, { useState, useEffect, Suspense, lazy } from 'react';
-import { useAuth } from '../contexts/SupabaseAuthContext';
+import { useAuth } from '../contexts/LocalOnlyAuthContext';
 import { localDatabase, Project as LocalProject, Task as LocalTask } from '../utils/supabase-database';
 import { Button } from './ui/button';
 import { Card, CardContent } from './ui/card';

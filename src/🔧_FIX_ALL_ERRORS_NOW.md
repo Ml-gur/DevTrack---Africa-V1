@@ -64,7 +64,7 @@ tasks       | 16
 
 I've already fixed the following code issues:
 
-#### ✅ Fixed `/contexts/SupabaseAuthContext.tsx`
+#### ✅ Fixed `/contexts/LocalOnlyAuthContext.tsx`
 - Registration now uses Supabase Auth API directly (no edge functions)
 - Profile loading now queries database directly
 - Profile updates now use Supabase client

@@ -10,7 +10,7 @@ import React, {
   Suspense,
 } from "react";
 
-import { SupabaseAuthProvider, useAuth } from "./contexts/SupabaseAuthContext";
+import { LocalOnlyAuthProvider, useAuth } from "./contexts/LocalOnlyAuthContext";
 import { StorageProvider, useStorage } from "./contexts/StorageContext";
 import { offlineDatabase as localDatabase } from "./utils/offline-database-wrapper";
 import { Button } from "./components/ui/button";
@@ -411,7 +411,7 @@ function App() {
 
   return (
     <ErrorBoundary>
-      <SupabaseAuthProvider>
+      <LocalOnlyAuthProvider>
         <StorageProvider>
           <Suspense fallback={<DashboardLoader />}>
             <StorageWarningToast />
@@ -422,7 +422,7 @@ function App() {
             <OfflineIndicator />
           </Suspense>
         </StorageProvider>
-      </SupabaseAuthProvider>
+      </LocalOnlyAuthProvider>
     </ErrorBoundary>
   );
 }
