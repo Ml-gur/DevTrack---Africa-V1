@@ -69,7 +69,7 @@ Updated all components to use Supabase:
 - `/.vercelignore` - Deployment exclusions
 
 ### Contexts
-- `/contexts/SupabaseAuthContext.tsx` - Supabase authentication
+- `/contexts/LocalOnlyAuthContext.tsx` - Supabase authentication
 
 ### Database
 - `/utils/supabase-database.ts` - Database service layer

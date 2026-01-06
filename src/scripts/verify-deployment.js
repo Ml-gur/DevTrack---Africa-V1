@@ -24,7 +24,7 @@ const requiredFiles = [
   'App.tsx',
   'lib/supabaseClient.ts',
   'utils/supabase/info.tsx',
-  'contexts/SupabaseAuthContext.tsx',
+  'contexts/LocalOnlyAuthContext.tsx',
   'utils/supabase-database.ts',
   'supabase/migrations/001_initial_schema.sql',
   'supabase/functions/server/index.tsx',

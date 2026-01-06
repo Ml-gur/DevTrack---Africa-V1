@@ -6,7 +6,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from './ui/
 import { Alert, AlertDescription } from './ui/alert';
 import { Mail, AlertCircle } from 'lucide-react';
 
-import { useAuth } from '../contexts/SupabaseAuthContext';
+import { useAuth } from '../contexts/LocalOnlyAuthContext';
 
 interface LoginPageProps {
   onBack: () => void;

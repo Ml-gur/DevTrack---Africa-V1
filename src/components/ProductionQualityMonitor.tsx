@@ -19,7 +19,7 @@ import { Badge } from './ui/badge'
 import { Button } from './ui/button'
 import { Progress } from './ui/progress'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from './ui/tabs'
-import { useAuth } from '../contexts/SupabaseAuthContext'
+import { useAuth } from '../contexts/LocalOnlyAuthContext'
 import { supabase } from '../lib/supabaseClient'
 
 interface HealthCheck {

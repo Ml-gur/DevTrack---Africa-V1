@@ -27,7 +27,7 @@ import {
 import { offlineSyncManager } from '../utils/offline-sync-manager'
 import { offlineDatabase } from '../utils/offline-database-wrapper'
 import { supabase } from '../lib/supabaseClient'
-import { useAuth } from '../contexts/SupabaseAuthContext'
+import { useAuth } from '../contexts/LocalOnlyAuthContext'
 
 interface TestResult {
   name: string

@@ -342,7 +342,7 @@ SELECT * FROM auth.config;
 
 | File | Changes |
 |------|---------|
-| `/contexts/SupabaseAuthContext.tsx` | ✅ Complete rewrite of auth functions |
+| `/contexts/LocalOnlyAuthContext.tsx` | ✅ Complete rewrite of auth functions |
 | - `signUp()` | Now uses Supabase Auth API directly |
 | - `loadProfile()` | Now queries database with auto-creation |
 | - `updateProfile()` | Now updates database directly |

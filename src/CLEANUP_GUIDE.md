@@ -153,7 +153,7 @@ The build process automatically excludes these via `.gitignore` and build script
 ```
 ❌ lib/supabaseClient.ts
 ❌ lib/legacySupabaseWrappers.ts
-❌ contexts/SupabaseAuthContext.tsx
+❌ contexts/LocalOnlyAuthContext.tsx
 ❌ utils/supabase/ (entire folder)
 ❌ utils/firebase/ (entire folder)
 ❌ services/databaseService.ts (old Supabase service)
@@ -223,7 +223,7 @@ rm components/*Test*.tsx
 rm components/*Debug*.tsx
 
 # Clean old contexts
-rm contexts/SupabaseAuthContext.tsx
+rm contexts/LocalOnlyAuthContext.tsx
 rm contexts/AuthProviderFixed.tsx
 
 # Clean Supabase files

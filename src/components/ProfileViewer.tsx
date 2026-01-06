@@ -11,7 +11,7 @@ import {
 import { Button } from './ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from './ui/card';
 import { Avatar } from './ui/avatar';
-import { useAuth } from '../contexts/SupabaseAuthContext';
+import { useAuth } from '../contexts/LocalOnlyAuthContext';
 import { displayPhoneNumber, COUNTRY_PHONE_CONFIGS } from '../utils/phone-formatter';
 
 interface ProfileViewerProps {

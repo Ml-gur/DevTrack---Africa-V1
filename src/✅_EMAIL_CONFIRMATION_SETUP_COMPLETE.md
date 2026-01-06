@@ -91,7 +91,7 @@ npm run dev
 
 ### ✅ Updated Files:
 
-1. **`/contexts/SupabaseAuthContext.tsx`**
+1. **`/contexts/LocalOnlyAuthContext.tsx`**
    - Added `resendConfirmation()` function
    - Handles email confirmation flow properly
    - Auto-creates profile after confirmation
@@ -367,7 +367,7 @@ Before deploying:
 
 ### Check These Files:
 1. `/🎯_NEW_SUPABASE_SETUP_WITH_EMAIL.md` - Full setup guide
-2. `/contexts/SupabaseAuthContext.tsx` - Auth logic
+2. `/contexts/LocalOnlyAuthContext.tsx` - Auth logic
 3. `/components/EmailConfirmationPage.tsx` - Email UI
 
 ### Common Issues:

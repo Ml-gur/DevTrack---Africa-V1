@@ -56,7 +56,7 @@ DevTrack Africa has been **successfully migrated** from local storage to a full 
 
 ### Application Core
 - `/App.tsx` - Now uses offline database wrapper
-- `/contexts/SupabaseAuthContext.tsx` - Uses config for credentials
+- `/contexts/LocalOnlyAuthContext.tsx` - Uses config for credentials
 - `/utils/supabase-database.ts` - Uses config for server URL
 - `/package.json` - Added verification scripts, updated description
 

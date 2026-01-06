@@ -11,19 +11,19 @@ const path = require('path');
 const REPLACEMENTS = [
   {
     from: "from '../contexts/LocalOnlyAuthContext'",
-    to: "from '../contexts/SupabaseAuthContext'"
+    to: "from '../contexts/LocalOnlyAuthContext'"
   },
   {
     from: "from '../contexts/LocalAuthContext'",
-    to: "from '../contexts/SupabaseAuthContext'"
+    to: "from '../contexts/LocalOnlyAuthContext'"
   },
   {
     from: 'from "../contexts/LocalOnlyAuthContext"',
-    to: 'from "../contexts/SupabaseAuthContext"'
+    to: 'from "../contexts/LocalOnlyAuthContext"'
   },
   {
     from: 'from "../contexts/LocalAuthContext"',
-    to: 'from "../contexts/SupabaseAuthContext"'
+    to: 'from "../contexts/LocalOnlyAuthContext"'
   }
 ];
 

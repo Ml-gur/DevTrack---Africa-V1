@@ -45,7 +45,7 @@
 
 ### Changed To:
 ```tsx
-✅ import { useAuth } from '../contexts/SupabaseAuthContext';
+✅ import { useAuth } from '../contexts/LocalOnlyAuthContext';
 ```
 
 ---
@@ -180,7 +180,7 @@ Result: Consistent auth! 🎉
 ### Import Pattern:
 ```tsx
 // ✅ CORRECT - Always use this
-import { useAuth } from '../contexts/SupabaseAuthContext';
+import { useAuth } from '../contexts/LocalOnlyAuthContext';
 
 // ❌ WRONG - Never use these
 import { useAuth } from '../contexts/LocalOnlyAuthContext';

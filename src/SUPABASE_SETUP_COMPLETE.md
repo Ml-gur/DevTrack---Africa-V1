@@ -71,7 +71,7 @@ import SupabaseIntegrationTest from './test-supabase-integration'
 
 ## 🔧 Integration Components
 
-### 1. Authentication Context (`/contexts/SupabaseAuthContext.tsx`)
+### 1. Authentication Context (`/contexts/LocalOnlyAuthContext.tsx`)
 
 Complete authentication system with:
 - User registration with email confirmation
@@ -81,7 +81,7 @@ Complete authentication system with:
 - Error handling
 
 ```typescript
-import { useAuth } from './contexts/SupabaseAuthContext'
+import { useAuth } from './contexts/LocalOnlyAuthContext'
 
 const { user, profile, signIn, signUp, signOut, updateProfile } = useAuth()
 ```

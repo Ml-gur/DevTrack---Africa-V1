@@ -22,7 +22,7 @@ import { useAuth } from '../contexts/LocalOnlyAuthContext';
 
 **After:**
 ```tsx
-import { useAuth } from '../contexts/SupabaseAuthContext';
+import { useAuth } from '../contexts/LocalOnlyAuthContext';
 ```
 
 ### 2. `/components/ProfileViewer.tsx`
@@ -33,7 +33,7 @@ import { useAuth } from '../contexts/LocalOnlyAuthContext';
 
 **After:**
 ```tsx
-import { useAuth } from '../contexts/SupabaseAuthContext';
+import { useAuth } from '../contexts/LocalOnlyAuthContext';
 ```
 
 ### 3. `/components/RegistrationPage.tsx`
@@ -44,7 +44,7 @@ import { useAuth } from '../contexts/LocalOnlyAuthContext';
 
 **After:**
 ```tsx
-import { useAuth } from '../contexts/SupabaseAuthContext';
+import { useAuth } from '../contexts/LocalOnlyAuthContext';
 ```
 
 ### 4. `/components/ProfileEditPage.tsx`
@@ -55,7 +55,7 @@ import { useAuth } from '../contexts/LocalOnlyAuthContext';
 
 **After:**
 ```tsx
-import { useAuth } from '../contexts/SupabaseAuthContext';
+import { useAuth } from '../contexts/LocalOnlyAuthContext';
 ```
 
 ## 📊 Context Architecture Explanation
@@ -113,7 +113,7 @@ App.tsx
 ### Import Pattern to Use:
 ```tsx
 // ✅ CORRECT - Use this for all components
-import { useAuth } from '../contexts/SupabaseAuthContext';
+import { useAuth } from '../contexts/LocalOnlyAuthContext';
 
 // ❌ WRONG - Don't use these
 import { useAuth } from '../contexts/LocalOnlyAuthContext';

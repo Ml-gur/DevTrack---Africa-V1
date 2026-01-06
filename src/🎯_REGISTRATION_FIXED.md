@@ -181,7 +181,7 @@ CREATE POLICY "Users can manage own profile"
 
 ## What Changed in the Code?
 
-**File:** `/contexts/SupabaseAuthContext.tsx`
+**File:** `/contexts/LocalOnlyAuthContext.tsx`
 
 ### `signUp()` Function
 - ✅ Now uses `supabase.auth.signUp()`

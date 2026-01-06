@@ -3,7 +3,7 @@
 // 
 // If you're looking for data operations, use:
 // - supabaseService from './supabase/database-service'
-// - SupabaseAuthContext from '../contexts/SupabaseAuthContext'
+// - SupabaseAuthContext from '../contexts/LocalOnlyAuthContext'
 //
 // This file is kept as placeholder to prevent import errors during cleanup
 

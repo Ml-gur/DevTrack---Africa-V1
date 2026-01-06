@@ -8,7 +8,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const CORRECT_IMPORT = "from '../contexts/SupabaseAuthContext'";
+const CORRECT_IMPORT = "from '../contexts/LocalOnlyAuthContext'";
 const WRONG_IMPORTS = [
   "from '../contexts/LocalOnlyAuthContext'",
   "from '../contexts/LocalAuthContext'",
